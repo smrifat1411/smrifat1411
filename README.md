@@ -21,5 +21,5 @@ TypeScript, Next.js, NestJS, Python.
 ### Real-time and device systems
 
 - Campus device backend — Django REST API serving RFID attendance terminals and ESP32 exam-hall displays across a university department.
-- [Offline-first POS](https://github.com/smrifat1411/pos_offline_sync_xpeedpos_basic) — every sale commits to local SQLite first and reconciles with the server when the connection returns.
+- [Offline-first POS](https://github.com/smrifat1411/offline-first-pos) — every sale commits to local SQLite first and reconciles with the server when the connection returns.
 - Pharmaceutical calibration tooling — paired web and Electron desktop apps, used on a factory floor.
